@@ -1,0 +1,1581 @@
+Vault 108
+
+# BITSY VERSION 8.14
+
+! VER_MAJ 8
+! VER_MIN 14
+! ROOM_FORMAT 1
+! DLG_COMPAT 0
+! TXT_MODE 0
+
+PAL 0
+11,50,204
+254,255,67
+255,255,255
+NAME blueprint
+
+ROOM 0
+x,f,x,f,x,f,f,f,f,f,f,x,f,x,f,x
+x,f,x,f,x,f,j,0,0,i,f,x,f,x,f,x
+x,f,x,f,x,f,0,c,b,0,f,x,f,x,f,x
+x,f,x,f,x,f,0,d,e,0,f,x,f,x,f,x
+x,f,x,f,x,f,g,0,0,h,f,x,f,x,f,x
+k,y,k,k,k,k,k,k,k,k,k,k,k,k,y,k
+0,a,0,13,0,0,0,l,0,0,0,0,12,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,13,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,13,0,0,0,a,0
+0,a,0,12,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,12,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,a,a,a,a,0,0,0,0,a,a,a,a,a,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NAME Outside
+EXT 7,6 1 7,11
+PAL 0
+TUNE 6
+
+ROOM 1
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,q,r,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,s,t,f,x,f,x,f,x,f
+f,k,k,k,k,k,15,l,0,14,k,k,k,k,k,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,m,m,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,p,o,0,f
+f,0,f,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,m,m,0,0,f
+f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f
+x,f,x,f,x,f,j,0,0,i,f,x,f,x,f,x
+x,f,x,f,x,f,0,c,b,0,f,x,f,x,f,x
+NAME front entrance
+EXT 7,3 2 7,13
+PAL 0
+TUNE 6
+
+ROOM 2
+f,x,f,x,f,x,f,s,t,f,x,f,x,f,x,f
+f,k,k,k,k,k,15,l,0,14,k,k,k,k,k,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,m,f
+f,0,0,v,w,u,15,0,0,14,v,w,u,0,m,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,v,w,u,15,0,0,14,v,w,u,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,m,0,v,w,u,15,0,0,14,v,w,u,0,0,f
+f,m,m,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,z,z,z,z,z,15,0,0,14,z,z,z,z,z,f
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,q,r,f,x,f,x,f,x,f
+NAME Vault Cafe
+EXT 7,1 4 7,12
+PAL 0
+TUNE 7
+
+ROOM 4
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,q,r,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,s,t,f,x,f,x,f,x,f
+f,k,k,k,k,k,15,l,0,14,k,k,k,k,k,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,p,o,0,15,0,0,14,0,0,0,0,m,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,m,f
+f,m,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,m,0,p,o,0,15,0,0,14,p,o,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,m,f
+f,0,0,p,o,0,15,0,0,14,0,0,0,m,m,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,z,z,z,z,z,15,0,0,14,z,z,z,z,z,f
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,q,r,f,x,f,x,f,x,f
+NAME Vault Lab
+EXT 7,3 5 7,12
+PAL 0
+TUNE 7
+
+ROOM 5
+f,x,f,x,f,x,f,c,b,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,d,e,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,k,k,k,k,k,15,0,0,14,k,k,k,k,k,f
+f,0,0,0,0,z,1b,0,0,1c,z,0,0,0,m,f
+f,0,0,0,0,14,0,0,0,0,15,0,0,0,m,f
+f,m,m,0,0,14,1f,1e,1e,1d,15,0,0,0,0,f
+f,0,m,0,0,14,0,0,0,0,15,0,0,0,0,f
+f,0,0,0,0,k,1a,0,0,19,k,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,z,z,z,z,z,15,0,0,14,z,z,z,z,z,f
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,q,r,f,x,f,x,f,x,f
+NAME Vault Office
+PAL 0
+TUNE 7
+
+ROOM 6
+f,x,f,x,f,x,f,c,b,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,d,e,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,k,k,k,k,k,15,l,0,14,k,k,k,k,k,f
+f,0,0,0,0,z,1b,0,0,1c,z,0,0,0,m,f
+f,0,0,0,0,14,0,0,0,0,15,0,0,0,m,f
+f,m,m,0,0,14,1f,1e,1e,1d,15,0,0,0,0,f
+f,0,m,0,0,14,0,0,0,0,15,0,0,0,0,f
+f,0,0,0,0,k,1a,0,0,19,k,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,0,0,0,0,0,15,0,0,14,0,0,0,0,0,f
+f,z,z,z,z,z,15,1h,0,14,z,z,z,z,z,f
+f,x,f,x,f,x,f,f,f,f,x,f,x,f,x,f
+f,x,f,x,f,x,f,q,r,f,x,f,x,f,x,f
+NAME Vault Office End
+ITM 0 7,4
+END g 7,3
+END h 7,13
+PAL 0
+TUNE 5
+
+TIL 10
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+TIL 11
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+TIL 12
+00000000
+00000000
+00000000
+00000000
+01000000
+01010001
+10101010
+10100110
+NAME Grass
+
+TIL 13
+00000000
+00000000
+00000000
+00000000
+00100000
+10010100
+01010010
+01010101
+NAME Grass 2
+
+TIL 14
+10000000
+10000000
+10000000
+10000000
+10000000
+10000000
+10000000
+10000000
+NAME Vault Floor lines 1
+
+TIL 15
+00000001
+00000001
+00000001
+00000001
+00000001
+00000001
+00000001
+00000001
+
+TIL 16
+11111111
+11111111
+11111111
+11111111
+01111111
+00011111
+00000111
+00000001
+WAL true
+
+TIL 17
+11111111
+11111111
+11111111
+11111111
+11111110
+11111000
+11100000
+10000000
+WAL true
+
+TIL 18
+11111111
+11111111
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+NAME Desk Middle
+WAL true
+
+TIL 19
+11111111
+10000000
+10000000
+10000000
+10000000
+10000000
+10000000
+10000000
+
+TIL a
+01111110
+11000011
+10100101
+10011001
+10011001
+10100101
+11000011
+01111110
+NAME Fence
+WAL true
+
+TIL b
+00000000
+00000000
+00000000
+00000000
+10001100
+01010010
+01010010
+01001100
+NAME Vault Number 1
+WAL true
+
+TIL c
+00000000
+00000000
+00000000
+00000000
+00100011
+01100100
+00100100
+00100100
+NAME vault number 2
+WAL true
+
+TIL d
+00100100
+00100100
+01110011
+00000000
+00000000
+00000000
+00000000
+00000000
+NAME vault number 3
+WAL true
+
+TIL e
+01010010
+01010010
+10001100
+00000000
+00000000
+00000000
+00000000
+00000000
+NAME vault number 4
+WAL true
+
+TIL f
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME Hard Wall
+WAL true
+
+TIL g
+00000000
+10000000
+11000000
+11000000
+11100000
+11110000
+11111100
+11111110
+NAME Vault Bottom Left
+WAL true
+
+TIL h
+00000000
+00000001
+00000011
+00000011
+00000111
+00001111
+00111111
+01111111
+NAME vault bottom right
+WAL true
+
+TIL i
+01111111
+00111111
+00001111
+00000111
+00000011
+00000011
+00000001
+00000000
+NAME vault top right
+WAL true
+
+TIL j
+11111110
+11111100
+11110000
+11100000
+11000000
+11000000
+10000000
+00000000
+NAME vault top left
+WAL true
+
+TIL k
+11111111
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+NAME Line Top
+
+TIL l
+00000000
+00011000
+00111100
+01111110
+00011000
+00011000
+00011000
+00000000
+NAME Up arrow
+
+TIL m
+01111110
+11000011
+10000001
+11011011
+11011011
+10000001
+11000011
+01111110
+NAME Vault box
+WAL true
+
+TIL o
+11111111
+11111111
+00000011
+00000011
+00000011
+00000011
+00000011
+00000000
+NAME Table 1
+WAL true
+
+TIL p
+11111111
+11111111
+11000000
+11000000
+11000000
+11000000
+11000000
+00000000
+NAME Table 2
+WAL true
+
+TIL q
+11111111
+11011100
+10011100
+10001000
+10001000
+10001000
+10001000
+10001000
+NAME Door Top Right
+WAL true
+
+TIL r
+11111111
+00111011
+00111001
+00010001
+00010001
+00010001
+00010001
+00010001
+NAME Door Top Left
+WAL true
+
+TIL s
+10001000
+10001000
+10001000
+10001000
+10001000
+10011100
+10011100
+11111111
+NAME Door Bottom Left
+WAL true
+
+TIL t
+00010001
+00010001
+00010001
+00010001
+00010001
+00111001
+00111001
+11111111
+NAME Door Bottom Right
+WAL true
+
+TIL u
+11111110
+11111110
+00000100
+00000100
+11111111
+00000010
+00000010
+00000010
+NAME Lunch Table 1
+
+TIL v
+01111111
+01111111
+00100000
+00100000
+11111111
+01000000
+01000000
+01000000
+NAME Lunch table 2
+
+TIL w
+11111111
+11111111
+00000000
+00000000
+11111111
+00000000
+00000000
+00000000
+NAME Lunch Table 3
+
+TIL x
+11110101
+10100101
+10100101
+10101101
+10110101
+10100101
+10100101
+10101111
+NAME Steel
+WAL true
+
+TIL y
+11111111
+11000011
+10100101
+10011001
+10011001
+10100101
+11000011
+01111110
+NAME Fence 2
+WAL true
+
+TIL z
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+11111111
+NAME Line Bottom
+
+TIL 1a
+11111111
+00000001
+00000001
+00000001
+00000001
+00000001
+00000001
+00000001
+
+TIL 1b
+00000001
+00000001
+00000001
+00000001
+00000001
+00000001
+00000001
+11111111
+
+TIL 1c
+10000000
+10000000
+10000000
+10000000
+10000000
+10000000
+10000000
+11111111
+
+TIL 1d
+11111111
+11111111
+11111111
+00000011
+00000011
+00000011
+00000011
+00000000
+WAL true
+
+TIL 1e
+11111111
+11111111
+11111111
+00000000
+00000000
+00000000
+00000000
+00000000
+WAL true
+
+TIL 1f
+11111111
+11111111
+11111111
+11000000
+11000000
+11000000
+11000000
+00000000
+WAL true
+
+TIL 1g
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+TIL 1h
+00000000
+00011000
+00011000
+00011000
+01111110
+00111100
+00011000
+00000000
+
+SPR 10
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG j
+POS 6 4,11
+
+SPR 11
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG k
+POS 6 11,12
+
+SPR 12
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG l
+POS 6 12,10
+
+SPR 13
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME Gary again
+DLG m
+POS 4 11,10
+BLIP 2
+
+SPR 14
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME Gary Once Again
+DLG n
+POS 1 13,4
+BLIP 2
+
+SPR 15
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME First Gary
+DLG o
+POS 1 11,10
+BLIP 2
+
+SPR 16
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME Cannibal Gary
+DLG p
+POS 4 4,6
+BLIP 2
+
+SPR 17
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG q
+POS 6 2,12
+
+SPR 18
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG r
+POS 6 2,9
+
+SPR 19
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG s
+POS 6 14,7
+
+SPR A
+00011000
+00011000
+01111110
+10111101
+10111101
+00111100
+00100100
+00100100
+POS 0 7,14
+
+SPR a
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+NAME cat
+DLG 0
+BLIP 1
+
+SPR b
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME Gary 1
+DLG 3
+POS 1 2,8
+BLIP 2
+
+SPR c
+00000000
+00000000
+01111110
+01000010
+01000010
+01000010
+01111110
+01111110
+>
+00000000
+00000000
+01111110
+01000010
+01010010
+01000010
+01111110
+01111110
+NAME Terminal
+DLG 4
+POS 1 12,6
+BLIP 1
+
+SPR e
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME Gary 2
+DLG 5
+POS 2 11,9
+BLIP 2
+
+SPR f
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME Gary 3
+DLG 6
+POS 2 2,6
+BLIP 2
+
+SPR g
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00111100
+00100100
+>
+00000000
+00011000
+00011000
+01111110
+10111101
+00111100
+00111100
+00100100
+NAME Gary 4
+DLG 7
+POS 2 8,2
+BLIP 2
+
+SPR h
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+SPR i
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+SPR j
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+SPR k
+00000000
+00000000
+01111110
+01000010
+01000010
+01000010
+01111110
+01111110
+>
+00000000
+00000000
+01111110
+01000010
+01010010
+01000010
+01111110
+01111110
+NAME Terminal 2
+DLG 8
+POS 4 10,7
+BLIP 1
+
+SPR l
+00000000
+00000000
+00000000
+00000000
+00000000
+00000100
+11111100
+11111100
+NAME Laying Gary
+POS 4 4,10
+
+SPR m
+00000000
+00000000
+00000000
+00000000
+00000000
+00110000
+00111111
+00111111
+NAME Lating Gary 2
+POS 4 3,10
+
+SPR n
+00000000
+00000000
+00000000
+00000000
+00000000
+00000100
+11111100
+11111100
+NAME Laying Gary Legs 2
+POS 4 4,7
+
+SPR o
+00000000
+00000000
+00000000
+00000000
+00000000
+00000100
+11111100
+11111100
+NAME Laying Gary Legs 3
+POS 4 4,4
+
+SPR p
+00000000
+00000000
+00000000
+00000000
+00000000
+00110000
+00111111
+00111111
+NAME Laying Gary Head 2
+POS 4 3,7
+
+SPR q
+00000000
+00000000
+00000000
+00000000
+00000000
+00110000
+00111111
+00111111
+NAME Laying Gary Head 2
+POS 4 3,4
+
+SPR r
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+NAME Bones 1
+DLG 9
+POS 2 11,6
+
+SPR s
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+NAME Bones 2
+DLG a
+POS 5 6,5
+
+SPR t
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+NAME Bones 3
+DLG b
+POS 4 12,5
+
+SPR u
+00000000
+00000000
+01111110
+01000010
+01000010
+01000010
+01111110
+01111110
+>
+00000000
+00000000
+01111110
+01000010
+01010010
+01000010
+01111110
+01111110
+NAME Terminal 3
+DLG c
+POS 5 8,5
+BLIP 1
+
+SPR v
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+NAME Bones 4
+DLG d
+POS 5 11,12
+
+SPR w
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+NAME Bones 5
+DLG e
+POS 5 4,11
+
+SPR x
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG f
+POS 5 12,10
+
+SPR y
+00000000
+00000000
+01111110
+01000010
+01000010
+01000010
+01111110
+01111110
+>
+00000000
+00000000
+01111110
+01000010
+01010010
+01000010
+01111110
+01111110
+NAME Terminal Null
+POS 6 8,5
+
+SPR z
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG i
+POS 6 6,5
+
+SPR 1a
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG v
+POS 5 14,7
+
+SPR 1b
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG t
+POS 5 2,9
+
+SPR 1c
+00000000
+00000000
+00001111
+00001011
+00101111
+01010110
+10101001
+11111111
+DLG u
+POS 5 2,12
+
+ITM 0
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+NAME Choice
+DLG 1
+
+ITM 1
+00000000
+00111100
+00100100
+00111100
+00010000
+00011000
+00010000
+00011000
+NAME key
+DLG 2
+BLIP 2
+
+DLG 0
+I'm a cat
+NAME cat dialog
+
+DLG 1
+"""
+You are offered a choice...{pg}Activate the fail safe and protect the
+wasteland of the clone's aggression or...{pg}Walk right back out the door you came in, and
+forget all that you had seen.
+"""
+NAME Choice
+
+DLG 2
+A key! {wvy}What does it open?{wvy}
+NAME key dialog
+
+DLG 3
+*This vault dweller seems shocked at your presence*{pg} {shk}Gary!{/shk}... {shk}GARY! GARY!{/shk}
+NAME Gary 1 dialog
+
+DLG 4
+"""
+*Terminal appears to be in working condition* {pg}Welcome to ROBCO Industries (TM) Termlink
+Booting...{pg}Vault 108 Overseer McPaterson Log 1:
+Experiment not going entirely to plan{pg}Despite major breakthroughs, the generational
+decline problem remains... unresolved{pg}Further tweaks to the automatic cloning
+machine will be made.
+"""
+NAME Terminal dialog
+
+DLG 5
+gaaarrryyyy...{pg}gaaaaaaaaarrrrrrrrryyyyyyyyyyy...{pg}{shk}GARY!{/shk}
+NAME Gary 2 dialog
+
+DLG 6
+*This one seems particularly calm*{pg}hmmm... *Singing* {wvy}gary gary{/wvy} {rbw}{wvy}GAARRRYYYYY{/wvy}{/rbw}
+NAME Gary 3 dialog
+
+DLG 7
+*Gives you a polite nod*{pg}gary.
+NAME Gary 4 dialog
+
+DLG 8
+"""
+Welcome to ROBCO Industries (TM) Termlink
+Booting...{pg}Vault 108 Overseer McPaterson Log 2: Gary 63 attacked
+and killed a lab assistant.
+{pg}He was euthanized for the safety of the vault.{pg}If we cannot find a solution to their growing aggression soon, I fear we may have to put a premature end to the experiment.{pg}We are starting to be heavily outnumbered, perhaps we misjudged the appropriate cloning rate.
+"""
+NAME Terminal 2
+
+DLG 9
+*Pile of human remains*
+NAME sprite r dialog
+
+DLG a
+*Long dead Overseer McPaterson*
+NAME Bones 2 dialog
+
+DLG b
+*Pile of human remains*
+NAME Bones 3 dialog
+
+DLG c
+"""
+Welcome to ROBCO Industries (TM) Termlink
+Booting...{pg}Vault 108 Overseer McPaterson Log 3: We have sealed
+ourselves in the overseer office.
+{pg}The Garys have moved beyond occasional aggression,
+They will now attack any nonclone on sight.{pg}we have no way to access the cloning machine while
+locked in this Office. And we have sealed off the lower levels.{pg}There is however, a manual fail safe hidden in the
+office's vault numbering wall decoration.{pg}The failsafe disables the cloning machine,
+and floods the vault with poison gas.{pg}This doesn't really do us much good.{pg}We will do what we can to remedy the situation,
+and reach out to Vault-Tec for support.{exit "6" 7 5}
+"""
+NAME Terminal 3
+
+DLG d
+*Pile of human remains*
+NAME Bones 4 dialog
+
+DLG e
+*Pile of human remains*
+NAME Bones 5 dialog
+
+DLG f
+*Pile of human remains*
+NAME sprite x dialog
+
+DLG g
+"""
+You find a red button hidden beneath a panel in the 
+numbers on the wall. hesitantly you press the button.
+The room immediately floods with green poison gas, killing
+you along with everything else in the vault.
+"""
+NAME ending 1
+
+DLG h
+"""
+You are attacked by multiple clones on your 
+way out of the vault. Ultimately you make it out in one piece, 
+leaving Vault 108 as nothing more than another 
+campfire story.
+"""
+NAME ending 2
+
+DLG i
+*Pile of human remains*
+NAME sprite z dialog
+
+DLG j
+*Pile of human remains*
+NAME sprite 10 dialog
+
+DLG k
+*Pile of human remains*
+NAME sprite 11 dialog
+
+DLG l
+*Pile of human remains*
+NAME sprite 12 dialog
+
+DLG m
+*He lunges at you and misses*{pg}HAHAHA {wvy}GAAARRRYYY{/wvy} HAHAHA {wvy}GGAAARRRRYYYY{/wvy}
+NAME Gary again dialog
+
+DLG n
+"""
+gary. gary. gary. gary. gary. gary.
+gary. gary. gary. gary. gary. gary.
+"""
+NAME Gary Once Again dialog
+
+DLG o
+"""
+Gary? Gary Gary Gary? gary gary...
+g-g-gary? gary.
+"""
+NAME First Gary dialog
+
+DLG p
+"""
+*This Gary is picking pieces off
+the test subject on the table and eating them*{pg}{wvy}mmmMMMMMmmmm{/wvy} {wvy}ggaarrryyy{/wvy}
+"""
+NAME Cannibal Gary dialog
+
+DLG q
+*Pile of human remains*
+NAME sprite 17 dialog
+
+DLG r
+*Pile of human remains*
+NAME sprite 18 dialog
+
+DLG s
+*Pile of human remains*
+NAME sprite 19 dialog
+
+DLG t
+*Pile of human remains*
+NAME sprite 1b dialog
+
+DLG u
+*Pile of human remains*
+NAME sprite 1c dialog
+
+DLG v
+*Pile of human remains*
+NAME sprite 1a dialog
+
+VAR a
+42
+
+TUNE 1
+d,s,d,0,3d5,0,0,0,3l,0,0,0,3s,0,0,0
+16d2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+4l,0,0,0,s,0,3l,0,0,0,2s,0,2m,0,2r,0
+16m2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+3d,0,0,0,3d5,0,0,0,3l,0,0,0,3s,0,0,0
+16l2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+3l,0,0,0,s,0,4m,0,0,0,4r,0,0,0,0,0
+16s2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NAME finale fanfare
+KEY C,D,E,F,G,A,B d,r,m,s,l
+TMP XFST
+SQR P2 P8
+ARP INT8
+
+TUNE 2
+0,0,2G,0,A,0,B,0,2C5,0,B,A,G,0,2G,0
+G3,0,D,0,G3,0,D,0,2A3,0,E,0,C,0,E,0
+>
+2F#,0,G,0,A,0,F#,0,2E,0,F#,E,4D,0,0,0
+2D,0,E,0,F#,0,D,0,2C,0,2G3,0,2F#3,0,D2,0
+>
+0,0,2G,0,A,0,B,0,2C5,0,B,A,G,0,G,0
+2G2,0,D,D5,G3,G,D,0,2C2,0,E,E5,C3,C,E5,0
+>
+2D,0,C5,B,A,0,A,0,4A,0,0,0,F#,0,0,0
+A2,0,E3,0,C3,0,E3,0,D3,0,A3,0,D,0,0,0
+>
+2E5,0,2G,0,2G5,0,2G,0,2F#5,0,2E5,0,2D5,0,2C5,0
+2C3,0,2E,0,2E5,0,2C,0,2A3,0,2C,0,2F#,0,2E,0
+>
+3B,0,0,0,2E5,0,D5,0,4A,0,0,0,G,0,0,0
+2G3,0,B3,0,2D,0,D3,0,2C3,0,G3,0,D#,0,0,0
+>
+0,0,2G,0,A,0,2B,0,C5,0,B,C5,A,0,G,0
+A2,0,A3,0,C,0,2D,0,D#,0,D,E,C,0,C3,0
+>
+8B,0,0,0,0,0,0,0,A,0,2F#,0,E,0,D,0
+D3,0,A3,0,F#,0,D,0,C,0,2D3,0,C3,0,F#3,0
+NAME tuneful town
+TMP FST
+SQR P4 P2
+
+TUNE 3
+3F5,0,0,A#,0,2C#5,0,A#,3F5,0,0,F#5,0,0,2F5,0
+A#3,C#,F,0,0,F,C#,F,A#3,C#,F,A#,0,A#,C#,F
+>
+3F5,0,0,A,0,2C#5,0,A,3F5,0,0,2A#5,0,A#,D#5,0
+A3,C#,F,A3,0,F,C#,F,A,C#,F,0,D#,0,C#5,0
+>
+4F5,0,0,0,G#,2C#5,0,G#,3F5,0,0,D#5,0,F5,2C#5,0
+G#3,C#,F,3F#,0,0,2F,0,G#3,C#,F,F#,B,A,F,D#
+>
+4D#5,0,0,0,0,0,2A#,0,4A#,0,0,0,0,0,A#,C5
+G3,D#,F,G,0,D#,F,G,G3,D#,G,F,0,F,D#,C#3
+>
+4C#5,0,0,0,0,0,2C#5,0,3C#5,0,0,D#5,0,0,2C#5,0
+F#2,C#,F#3,A#3,0,F#3,C#3,F#3,F#2,A,F#3,C#,0,F#3,A3,F#3
+>
+3C#5,0,0,F,3C5,0,0,C,3C5,0,0,D#,3A#,0,0,0
+F2,D#3,A3,0,0,F3,C#,0,F#2,A#3,D#3,0,0,F#3,C#,C
+>
+3A#,0,0,0,C5,0,C#5,0,A#,0,C#,D#,G#,G#3,0,C#3
+C3,A#3,C,E,A,0,A#,0,0,B2,B3,0,2F,0,0,0
+>
+A#,0,A#3,0,C#,0,F,0,A#,0,0,0,0,0,0,0
+A#2,0,C#3,0,F3,0,A#3,0,D,0,0,0,0,F#3,0,F3
+NAME rhythmic ruins
+TMP MED
+SQR P4 P4
+
+TUNE 4
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3C2,0,0,F#2,3G2,0,0,F#2,3C#2,0,0,F#2,3G2,0,0,F#2
+>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3D2,0,0,F#2,3G2,0,0,F#2,3C2,0,0,G#2,2G#2,0,0,0
+TMP MED
+SQR P4 P4
+
+TUNE 5
+r,m,0,s,l,0,0,r,m,0,0,s,l,0,r,0
+16d2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+l,s,0,r,m,0,s,l,s,0,r,0,s,l,s,0
+16l2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+r,m,0,r,s,d5,r,0,0,m,r,0,s,l,0,d5
+16d2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+d5,l,s,l,s,0,r,l,m,r,l,m,3d,0,0,d
+16l2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NAME Fragmented
+KEY C,D,D#,F,G,G#,A# d,r,m,s,l
+TMP FST
+SQR P4 P8
+ARP UP
+
+TUNE 6
+11s,0,0,0,0,0,0,0,0,0,0,r,r,3m,0,0
+16m2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+10d,0,0,0,0,0,0,0,0,0,r,m,4s,0,0,0
+16d2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+6l,0,0,0,0,0,d5,4s,0,0,0,m,m,3r,0,0
+16r2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+3l,0,0,l,l,2s,0,5s,0,0,0,0,4r,0,0,0
+16s2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NAME Lullaby
+KEY C,D,D#,F,G,G#,A# d,r,m,s,l
+TMP SLW
+SQR P2 P4
+ARP UP
+
+TUNE 7
+0,l,0,l,0,l,0,0,l,s,0,s,0,s,0,0
+16r2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+l,0,t,0,l,t,0,0,l,0,t,0,t,l,0,0
+16f2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+0,s,0,s,0,s,0,0,s,l,0,l,0,l,0,0
+16r2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>
+t,0,l,0,l,t,0,l,t,0,l,0,t,l,0,0
+16f2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NAME Sus
+KEY C,D,D#,F,G,G#,A# d,r,m,f,s,l,t
+TMP SLW
+SQR P4 P4
+ARP INT8
+
+BLIP 1
+D2,F5,D3
+NAME Terminal
+ENV 441 150 11 201 47
+BEAT 435 252
+SQR P2
+
+BLIP 2
+F2,C2,0
+NAME Gary
+ENV 92 91 7 131 97
+BEAT 63 0
+SQR P8
+
